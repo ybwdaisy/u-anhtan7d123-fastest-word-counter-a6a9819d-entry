@@ -1,5 +1,9 @@
 # Fastest Word Counter
 
+[![make.fun · u-anhtan7d123-fastest-word-counter-a6a9819d](https://make.fun/badge/u-anhtan7d123-fastest-word-counter-a6a9819d.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-word-counter-a6a9819d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-word-counter-a6a9819d)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-word-counter-a6a9819d/ybwdaisy/u-anhtan7d123-fastest-word-counter-a6a9819d-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-word-counter-a6a9819d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-word-counter-a6a9819d)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-word-counter-a6a9819d/ybwdaisy/u-anhtan7d123-fastest-word-counter-a6a9819d-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-word-counter-a6a9819d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-word-counter-a6a9819d)
+
 A Python 3.13 program that reports the 100 most frequent tokens of one
 UTF-8 text, built for make.fun's
 [Fastest Word Counter](https://make.fun/bounty/u-anhtan7d123-fastest-word-counter-a6a9819d)
